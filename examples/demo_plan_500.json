@@ -1,0 +1,104 @@
+{
+  "token": {
+    "name": "Demo Long-Tail Token",
+    "symbol": "DEMO",
+    "mint": "DEMO_MINT_FICTIONAL"
+  },
+  "order_usd": 500.0,
+  "generated_at": "2026-12-12T06:52:34+00:00",
+  "verdict": "EXECUTABLE SIZE \u2014 estimated impact \u22641% in the deepest pool",
+  "total_reserve_usd": 520000.0,
+  "pool_count": 3,
+  "concentration_hhi": 0.6301775147928994,
+  "pools": [
+    {
+      "name": "DEMO / SOL (fictional pool A)",
+      "reserve_usd": 400000.0,
+      "volume_24h_usd": 180000.0,
+      "share_pct": 76.92307692307692,
+      "impact_pct_for_order": 0.25,
+      "max_order_usd": {
+        "0.5pct": 1000.0,
+        "1pct": 2000.0,
+        "2pct": 4000.0,
+        "5pct": 10000.0
+      }
+    },
+    {
+      "name": "DEMO / USDC (fictional pool B)",
+      "reserve_usd": 100000.0,
+      "volume_24h_usd": 30000.0,
+      "share_pct": 19.23076923076923,
+      "impact_pct_for_order": 1.0,
+      "max_order_usd": {
+        "0.5pct": 250.0,
+        "1pct": 500.0,
+        "2pct": 1000.0,
+        "5pct": 2500.0
+      }
+    },
+    {
+      "name": "DEMO / SOL (fictional pool C)",
+      "reserve_usd": 20000.0,
+      "volume_24h_usd": 2500.0,
+      "share_pct": 3.8461538461538463,
+      "impact_pct_for_order": 5.0,
+      "max_order_usd": {
+        "0.5pct": 50.0,
+        "1pct": 100.0,
+        "2pct": 200.0,
+        "5pct": 500.0
+      }
+    }
+  ],
+  "split_plan": [
+    {
+      "pool": "DEMO / SOL (fictional pool A)",
+      "share_pct": 76.92307692307692,
+      "order_usd": 384.61538461538464,
+      "impact_pct": 0.19230769230769232
+    },
+    {
+      "pool": "DEMO / USDC (fictional pool B)",
+      "share_pct": 19.23076923076923,
+      "order_usd": 96.15384615384616,
+      "impact_pct": 0.19230769230769232
+    },
+    {
+      "pool": "DEMO / SOL (fictional pool C)",
+      "share_pct": 3.8461538461538463,
+      "order_usd": 19.23076923076923,
+      "impact_pct": 0.19230769230769232
+    }
+  ],
+  "depth_ladder": [
+    {
+      "order_usd": 100,
+      "best_pool_impact_pct": 0.05
+    },
+    {
+      "order_usd": 500,
+      "best_pool_impact_pct": 0.25
+    },
+    {
+      "order_usd": 1000,
+      "best_pool_impact_pct": 0.5
+    },
+    {
+      "order_usd": 5000,
+      "best_pool_impact_pct": 2.5
+    },
+    {
+      "order_usd": 10000,
+      "best_pool_impact_pct": 5.0
+    },
+    {
+      "order_usd": 50000,
+      "best_pool_impact_pct": 25.0
+    }
+  ],
+  "model": "Balanced constant-product approximation: quote reserve = reserve_in_usd/2; impact premium = order/quote_reserve. Concentrated-liquidity pools differ; verify against a live quote.",
+  "read_only": true,
+  "disclaimer": "Planning estimate only. Not financial advice; no wallet, routing, or trading.",
+  "attribution": "Offline fixture (fictional demo data)"
+}
